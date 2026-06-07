@@ -1,0 +1,1293 @@
+[2026-06-06T15:03:56]
+out=runs\baseline_cnn4096_svm_fixed\global
+prepared_dir=data\gt_paper_baseline
+data_dir=None
+descriptor=cnn4096
+classifier=svm
+approach=global
+patch_size=140
+no_food_per_instance=1
+seed=7
+batch_size=64
+device=cuda
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+svm_no_cv=True
+svm_fixed_c=1.0
+svm_fixed_gamma=scale
+svm_c_grid=[0.1, 1.0, 10.0, 100.0]
+svm_gamma_grid=['scale', 'auto']
+best_params={"global": {"C": 1.0, "cv": "disabled", "gamma": "scale"}, "patch": null}
+metrics=food_sa=0.917065390750, food_maa=0.821366013698, tray_accuracy=0.750000000000, test_instances=1254, test_trays=360
+[2026-06-06T15:26:41]
+out=runs\global_target_sweep\round1_c_gamma\c_0p001_gamma_auto
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.001
+svm_fixed_gamma=auto
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.759170653907, food_maa=0.529385758011, tray_accuracy=0.397222222222, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.065829346093, food_maa=-0.114614241989, tray_accuracy=-0.444777777778, abs_sum=0.625221365860
+[2026-06-06T15:29:01]
+out=runs\global_target_sweep\round1_c_gamma\c_0p001_gamma_0p001
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.001
+svm_fixed_gamma=0.001
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.708133971292, food_maa=0.529575334041, tray_accuracy=0.305555555556, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.116866028708, food_maa=-0.114424665959, tray_accuracy=-0.536444444444, abs_sum=0.767735139111
+[2026-06-06T15:31:36]
+out=runs\global_target_sweep\round1_c_gamma\c_0p001_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.001
+svm_fixed_gamma=scale
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.704146730463, food_maa=0.453592285147, tray_accuracy=0.300000000000, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.120853269537, food_maa=-0.190407714853, tray_accuracy=-0.542000000000, abs_sum=0.853260984390
+[2026-06-06T15:33:56]
+out=runs\global_target_sweep\round1_c_gamma\c_0p01_gamma_auto
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.01
+svm_fixed_gamma=auto
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.746411483254, food_maa=0.548344134307, tray_accuracy=0.369444444444, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.078588516746, food_maa=-0.095655865693, tray_accuracy=-0.472555555556, abs_sum=0.646799937995
+[2026-06-06T15:36:22]
+out=runs\global_target_sweep\round1_c_gamma\c_0p01_gamma_0p001
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.01
+svm_fixed_gamma=0.001
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.756778309410, food_maa=0.547159316534, tray_accuracy=0.386111111111, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.068221690590, food_maa=-0.096840683466, tray_accuracy=-0.455888888889, abs_sum=0.620951262945
+[2026-06-06T15:40:20]
+out=runs\global_target_sweep\round1_c_gamma\c_0p01_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.01
+svm_fixed_gamma=scale
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.696172248804, food_maa=0.541334344733, tray_accuracy=0.302777777778, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.128827751196, food_maa=-0.102665655267, tray_accuracy=-0.539222222222, abs_sum=0.770715628686
+[2026-06-06T15:42:43]
+out=runs\global_target_sweep\round1_c_gamma\c_0p1_gamma_auto
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.1
+svm_fixed_gamma=auto
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.759170653907, food_maa=0.564171865224, tray_accuracy=0.397222222222, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.065829346093, food_maa=-0.079828134776, tray_accuracy=-0.444777777778, abs_sum=0.590435258647
+[2026-06-06T15:45:07]
+out=runs\global_target_sweep\round1_c_gamma\c_0p1_gamma_0p001
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.1
+svm_fixed_gamma=0.001
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.734449760766, food_maa=0.499171125005, tray_accuracy=0.358333333333, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.090550239234, food_maa=-0.144828874995, tray_accuracy=-0.483666666667, abs_sum=0.719045780896
+[2026-06-06T15:48:54]
+out=runs\global_target_sweep\round1_c_gamma\c_0p1_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.1
+svm_fixed_gamma=scale
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.863636363636, food_maa=0.633705044403, tray_accuracy=0.608333333333, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.038636363636, food_maa=-0.010294955597, tray_accuracy=-0.233666666667, abs_sum=0.282597985900
+[2026-06-06T15:51:23]
+out=runs\global_target_sweep\round1_c_gamma\c_1p0_gamma_auto
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=1.0
+svm_fixed_gamma=auto
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.728867623604, food_maa=0.572718968187, tray_accuracy=0.350000000000, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.096132376396, food_maa=-0.071281031813, tray_accuracy=-0.492000000000, abs_sum=0.659413408208
+[2026-06-06T15:57:49]
+out=runs\global_target_sweep\round2_foodonly_c_scale\c_0p02_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.02
+svm_fixed_gamma=scale
+decision_labels=food_only
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.215311004785, food_maa=0.044858941996, tray_accuracy=0.175709876543, strict_tray_accuracy=0.000000000000, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.609688995215, food_maa=-0.599141058004, tray_accuracy=-0.666290123457, abs_sum=1.875120176676
+[2026-06-06T15:58:43]
+out=runs\global_target_sweep\round2_foodonly_c_scale\c_0p03_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.03
+svm_fixed_gamma=scale
+decision_labels=food_only
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.343700159490, food_maa=0.099509343619, tray_accuracy=0.309846781305, strict_tray_accuracy=0.033333333333, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.481299840510, food_maa=-0.544490656381, tray_accuracy=-0.532153218695, abs_sum=1.557943715586
+[2026-06-06T15:59:37]
+out=runs\global_target_sweep\round2_foodonly_c_scale\c_0p04_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.04
+svm_fixed_gamma=scale
+decision_labels=food_only
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.428229665072, food_maa=0.133947415180, tray_accuracy=0.387570546737, strict_tray_accuracy=0.052777777778, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.396770334928, food_maa=-0.510052584820, tray_accuracy=-0.454429453263, abs_sum=1.361252373011
+[2026-06-06T16:00:29]
+out=runs\global_target_sweep\round2_foodonly_c_scale\c_0p05_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.05
+svm_fixed_gamma=scale
+decision_labels=food_only
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.479266347687, food_maa=0.163558268539, tray_accuracy=0.440752865961, strict_tray_accuracy=0.072222222222, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.345733652313, food_maa=-0.480441731461, tray_accuracy=-0.401247134039, abs_sum=1.227422517813
+[2026-06-06T16:01:27]
+out=runs\global_target_sweep\round2_foodonly_c_scale\c_0p06_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.06
+svm_fixed_gamma=scale
+decision_labels=food_only
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.507974481659, food_maa=0.186838638867, tray_accuracy=0.473009259259, strict_tray_accuracy=0.091666666667, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.317025518341, food_maa=-0.457161361133, tray_accuracy=-0.368990740741, abs_sum=1.143177620215
+[2026-06-06T16:02:21]
+out=runs\global_target_sweep\round2_foodonly_c_scale\c_0p07_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.07
+svm_fixed_gamma=scale
+decision_labels=food_only
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.543062200957, food_maa=0.215108305168, tray_accuracy=0.510416666667, strict_tray_accuracy=0.108333333333, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.281937799043, food_maa=-0.428891694832, tray_accuracy=-0.331583333333, abs_sum=1.042412827209
+[2026-06-06T16:03:15]
+out=runs\global_target_sweep\round2_foodonly_c_scale\c_0p08_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.08
+svm_fixed_gamma=scale
+decision_labels=food_only
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.566188197767, food_maa=0.232730529067, tray_accuracy=0.533618827160, strict_tray_accuracy=0.127777777778, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.258811802233, food_maa=-0.411269470933, tray_accuracy=-0.308381172840, abs_sum=0.978462446005
+[2026-06-06T16:04:04]
+out=runs\global_target_sweep\round2_foodonly_c_scale\c_0p09_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.09
+svm_fixed_gamma=scale
+decision_labels=food_only
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.594896331738, food_maa=0.256925819165, tray_accuracy=0.568757716049, strict_tray_accuracy=0.166666666667, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.230103668262, food_maa=-0.387074180835, tray_accuracy=-0.273242283951, abs_sum=0.890420133047
+[2026-06-06T16:04:51]
+out=runs\global_target_sweep\round2_foodonly_c_scale\c_0p1_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.1
+svm_fixed_gamma=scale
+decision_labels=food_only
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.615629984051, food_maa=0.274362826602, tray_accuracy=0.591654541446, strict_tray_accuracy=0.188888888889, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.209370015949, food_maa=-0.369637173398, tray_accuracy=-0.250345458554, abs_sum=0.829352647901
+[2026-06-06T16:05:38]
+out=runs\global_target_sweep\round2_foodonly_c_scale\c_0p12_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.12
+svm_fixed_gamma=scale
+decision_labels=food_only
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.646730462520, food_maa=0.307919984544, tray_accuracy=0.623281525573, strict_tray_accuracy=0.225000000000, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.178269537480, food_maa=-0.336080015456, tray_accuracy=-0.218718474427, abs_sum=0.733068027363
+[2026-06-06T16:06:29]
+out=runs\global_target_sweep\round2_foodonly_c_scale\c_0p15_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.15
+svm_fixed_gamma=scale
+decision_labels=food_only
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.681818181818, food_maa=0.356718290131, tray_accuracy=0.663628747795, strict_tray_accuracy=0.277777777778, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.143181818182, food_maa=-0.287281709869, tray_accuracy=-0.178371252205, abs_sum=0.608834780256
+[2026-06-06T16:07:29]
+out=runs\global_target_sweep\round3_predict_all\c_0p1_gamma_auto
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.1
+svm_fixed_gamma=auto
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.000000000000, food_maa=0.000000000000, tray_accuracy=0.000000000000, strict_tray_accuracy=0.000000000000, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.825000000000, food_maa=-0.644000000000, tray_accuracy=-0.842000000000, abs_sum=2.311000000000
+[2026-06-06T16:08:19]
+out=runs\global_target_sweep\round3_predict_all\c_0p1_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.1
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.596491228070, food_maa=0.261579655688, tray_accuracy=0.574634038801, strict_tray_accuracy=0.175000000000, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.228508771930, food_maa=-0.382420344312, tray_accuracy=-0.267365961199, abs_sum=0.878295077442
+[2026-06-06T16:08:54]
+out=runs\global_target_sweep\round3_predict_all\c_1p0_gamma_auto
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=1.0
+svm_fixed_gamma=auto
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.000000000000, food_maa=0.000000000000, tray_accuracy=0.000000000000, strict_tray_accuracy=0.000000000000, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.825000000000, food_maa=-0.644000000000, tray_accuracy=-0.842000000000, abs_sum=2.311000000000
+[2026-06-06T16:09:38]
+out=runs\global_target_sweep\round3_predict_all\c_1p0_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=1.0
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.891547049442, food_maa=0.707235889926, tray_accuracy=0.886976410935, strict_tray_accuracy=0.669444444444, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.066547049442, food_maa=0.063235889926, tray_accuracy=0.044976410935, abs_sum=0.174759350302
+[2026-06-06T16:10:22]
+out=runs\global_target_sweep\round3_predict_all\c_10p0_gamma_auto
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=10.0
+svm_fixed_gamma=auto
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.000000000000, food_maa=0.000000000000, tray_accuracy=0.000000000000, strict_tray_accuracy=0.000000000000, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.825000000000, food_maa=-0.644000000000, tray_accuracy=-0.842000000000, abs_sum=2.311000000000
+[2026-06-06T16:11:08]
+out=runs\global_target_sweep\round3_predict_all\c_10p0_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=10.0
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.922647527911, food_maa=0.818445259437, tray_accuracy=0.923765432099, strict_tray_accuracy=0.758333333333, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.097647527911, food_maa=0.174445259437, tray_accuracy=0.081765432099, abs_sum=0.353858219447
+[2026-06-06T16:12:11]
+out=runs\global_target_sweep\round4_predict_all_c_mid\c_0p2_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.2
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.732057416268, food_maa=0.412506369081, tray_accuracy=0.717795414462, strict_tray_accuracy=0.341666666667, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.092942583732, food_maa=-0.231493630919, tray_accuracy=-0.124204585538, abs_sum=0.448640800189
+[2026-06-06T16:13:06]
+out=runs\global_target_sweep\round4_predict_all_c_mid\c_0p3_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.3
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.775917065391, food_maa=0.468049884893, tray_accuracy=0.751953262787, strict_tray_accuracy=0.411111111111, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.049082934609, food_maa=-0.175950115107, tray_accuracy=-0.090046737213, abs_sum=0.315079786930
+[2026-06-06T16:14:00]
+out=runs\global_target_sweep\round4_predict_all_c_mid\c_0p4_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.4
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.826156299841, food_maa=0.562573697853, tray_accuracy=0.810729717813, strict_tray_accuracy=0.522222222222, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.001156299841, food_maa=-0.081426302147, tray_accuracy=-0.031270282187, abs_sum=0.113852884174
+[2026-06-06T16:14:50]
+out=runs\global_target_sweep\round4_predict_all_c_mid\c_0p5_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.5
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.846889952153, food_maa=0.606665028231, tray_accuracy=0.838481040564, strict_tray_accuracy=0.572222222222, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.021889952153, food_maa=-0.037334971769, tray_accuracy=-0.003518959436, abs_sum=0.062743883358
+[2026-06-06T16:15:36]
+out=runs\global_target_sweep\round4_predict_all_c_mid\c_0p6_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.6
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.858851674641, food_maa=0.626238589364, tray_accuracy=0.852092151675, strict_tray_accuracy=0.586111111111, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.033851674641, food_maa=-0.017761410636, tray_accuracy=0.010092151675, abs_sum=0.061705236953
+[2026-06-06T16:16:19]
+out=runs\global_target_sweep\round4_predict_all_c_mid\c_0p7_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.7
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.870015948963, food_maa=0.646207251593, tray_accuracy=0.862303791887, strict_tray_accuracy=0.616666666667, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.045015948963, food_maa=0.002207251593, tray_accuracy=0.020303791887, abs_sum=0.067526992443
+[2026-06-06T16:17:00]
+out=runs\global_target_sweep\round4_predict_all_c_mid\c_0p8_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.8
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.880382775120, food_maa=0.668462871789, tray_accuracy=0.875799162257, strict_tray_accuracy=0.636111111111, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.055382775120, food_maa=0.024462871789, tray_accuracy=0.033799162257, abs_sum=0.113644809167
+[2026-06-06T16:17:40]
+out=runs\global_target_sweep\round4_predict_all_c_mid\c_0p9_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.9
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.881977671451, food_maa=0.675454295452, tray_accuracy=0.878411596120, strict_tray_accuracy=0.644444444444, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.056977671451, food_maa=0.031454295452, tray_accuracy=0.036411596120, abs_sum=0.124843563023
+[2026-06-06T16:18:45]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p45_gamma_0p8
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.45
+svm_fixed_gamma=0.8
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.823763955343, food_maa=0.565556172894, tray_accuracy=0.808507495591, strict_tray_accuracy=0.522222222222, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.001236044657, food_maa=-0.078443827106, tray_accuracy=-0.033492504409, abs_sum=0.113172376172
+[2026-06-06T16:19:23]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p45_gamma_0p95
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.45
+svm_fixed_gamma=0.95
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.833333333333, food_maa=0.581418270496, tray_accuracy=0.820405643739, strict_tray_accuracy=0.538888888889, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.008333333333, food_maa=-0.062581729504, tray_accuracy=-0.021594356261, abs_sum=0.092509419098
+[2026-06-06T16:20:16]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p45_gamma_1p071
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.45
+svm_fixed_gamma=1.071
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.834928229665, food_maa=0.584977958671, tray_accuracy=0.822442680776, strict_tray_accuracy=0.538888888889, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.009928229665, food_maa=-0.059022041329, tray_accuracy=-0.019557319224, abs_sum=0.088507590218
+[2026-06-06T16:21:03]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p45_gamma_1p2
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.45
+svm_fixed_gamma=1.2
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.836523125997, food_maa=0.580872892327, tray_accuracy=0.824129188713, strict_tray_accuracy=0.541666666667, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.011523125997, food_maa=-0.063127107673, tray_accuracy=-0.017870811287, abs_sum=0.092521044957
+[2026-06-06T16:21:59]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p45_gamma_1p4
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.45
+svm_fixed_gamma=1.4
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.840510366826, food_maa=0.588250557397, tray_accuracy=0.830703262787, strict_tray_accuracy=0.552777777778, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.015510366826, food_maa=-0.055749442603, tray_accuracy=-0.011296737213, abs_sum=0.082556546642
+[2026-06-06T16:22:34]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p5_gamma_0p8
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.5
+svm_fixed_gamma=0.8
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.835725677831, food_maa=0.586332800411, tray_accuracy=0.822813051146, strict_tray_accuracy=0.544444444444, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.010725677831, food_maa=-0.057667199589, tray_accuracy=-0.019186948854, abs_sum=0.087579826274
+[2026-06-06T16:23:15]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p5_gamma_0p95
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.5
+svm_fixed_gamma=0.95
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.840510366826, food_maa=0.594708608582, tray_accuracy=0.829499559083, strict_tray_accuracy=0.552777777778, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.015510366826, food_maa=-0.049291391418, tray_accuracy=-0.012500440917, abs_sum=0.077302199161
+[2026-06-06T16:23:59]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p5_gamma_1p071
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.5
+svm_fixed_gamma=1.071
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.846889952153, food_maa=0.606665028231, tray_accuracy=0.838481040564, strict_tray_accuracy=0.572222222222, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.021889952153, food_maa=-0.037334971769, tray_accuracy=-0.003518959436, abs_sum=0.062743883358
+[2026-06-06T16:24:48]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p5_gamma_1p2
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.5
+svm_fixed_gamma=1.2
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.850079744817, food_maa=0.610602757169, tray_accuracy=0.844036596120, strict_tray_accuracy=0.577777777778, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.025079744817, food_maa=-0.033397242831, tray_accuracy=0.002036596120, abs_sum=0.060513583768
+[2026-06-06T16:25:46]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p5_gamma_1p4
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.5
+svm_fixed_gamma=1.4
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.851674641148, food_maa=0.607418734006, tray_accuracy=0.846027336861, strict_tray_accuracy=0.575000000000, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.026674641148, food_maa=-0.036581265994, tray_accuracy=0.004027336861, abs_sum=0.067283244003
+[2026-06-06T16:26:21]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p55_gamma_0p8
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.55
+svm_fixed_gamma=0.8
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.843700159490, food_maa=0.602649055232, tray_accuracy=0.831933421517, strict_tray_accuracy=0.561111111111, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.018700159490, food_maa=-0.041350944768, tray_accuracy=-0.010066578483, abs_sum=0.070117682741
+[2026-06-06T16:26:59]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p55_gamma_0p95
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.55
+svm_fixed_gamma=0.95
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.852472089314, food_maa=0.614991317326, tray_accuracy=0.846582892416, strict_tray_accuracy=0.577777777778, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.027472089314, food_maa=-0.029008682674, tray_accuracy=0.004582892416, abs_sum=0.061063664404
+[2026-06-06T16:27:43]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p55_gamma_1p071
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.55
+svm_fixed_gamma=1.071
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.855661881978, food_maa=0.620567977924, tray_accuracy=0.849453262787, strict_tray_accuracy=0.580555555556, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.030661881978, food_maa=-0.023432022076, tray_accuracy=0.007453262787, abs_sum=0.061547166840
+[2026-06-06T16:28:26]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p55_gamma_1p2
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.55
+svm_fixed_gamma=1.2
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.857256778309, food_maa=0.623033461159, tray_accuracy=0.850842151675, strict_tray_accuracy=0.583333333333, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.032256778309, food_maa=-0.020966538841, tray_accuracy=0.008842151675, abs_sum=0.062065468826
+[2026-06-06T16:29:16]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p55_gamma_1p4
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.55
+svm_fixed_gamma=1.4
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.861244019139, food_maa=0.629326909712, tray_accuracy=0.855101410935, strict_tray_accuracy=0.594444444444, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.036244019139, food_maa=-0.014673090288, tray_accuracy=0.013101410935, abs_sum=0.064018520361
+[2026-06-06T16:29:48]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p6_gamma_0p8
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.6
+svm_fixed_gamma=0.8
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.851674641148, food_maa=0.614054433697, tray_accuracy=0.845194003527, strict_tray_accuracy=0.577777777778, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.026674641148, food_maa=-0.029945566303, tray_accuracy=0.003194003527, abs_sum=0.059814210978
+[2026-06-06T16:30:25]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p6_gamma_0p95
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.6
+svm_fixed_gamma=0.95
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.857256778309, food_maa=0.622491054847, tray_accuracy=0.851073633157, strict_tray_accuracy=0.586111111111, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.032256778309, food_maa=-0.021508945153, tray_accuracy=0.009073633157, abs_sum=0.062839356619
+[2026-06-06T16:31:04]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p6_gamma_1p071
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.6
+svm_fixed_gamma=1.071
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.858851674641, food_maa=0.626238589364, tray_accuracy=0.852092151675, strict_tray_accuracy=0.586111111111, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.033851674641, food_maa=-0.017761410636, tray_accuracy=0.010092151675, abs_sum=0.061705236953
+[2026-06-06T16:31:47]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p6_gamma_1p2
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.6
+svm_fixed_gamma=1.2
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.862041467305, food_maa=0.629967935353, tray_accuracy=0.855795855379, strict_tray_accuracy=0.597222222222, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.037041467305, food_maa=-0.014032064647, tray_accuracy=0.013795855379, abs_sum=0.064869387330
+[2026-06-06T16:32:38]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p6_gamma_1p4
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.6
+svm_fixed_gamma=1.4
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.865231259968, food_maa=0.633936189322, tray_accuracy=0.857905643739, strict_tray_accuracy=0.605555555556, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.040231259968, food_maa=-0.010063810678, tray_accuracy=0.015905643739, abs_sum=0.066200714386
+[2026-06-06T16:33:11]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p65_gamma_0p8
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.65
+svm_fixed_gamma=0.8
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.856459330144, food_maa=0.621209003565, tray_accuracy=0.850147707231, strict_tray_accuracy=0.583333333333, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.031459330144, food_maa=-0.022790996435, tray_accuracy=0.008147707231, abs_sum=0.062398033809
+[2026-06-06T16:33:47]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p65_gamma_0p95
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.65
+svm_fixed_gamma=0.95
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.860446570973, food_maa=0.627612215738, tray_accuracy=0.853712522046, strict_tray_accuracy=0.591666666667, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.035446570973, food_maa=-0.016387784262, tray_accuracy=0.011712522046, abs_sum=0.063546877281
+[2026-06-06T16:34:27]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p65_gamma_1p071
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.65
+svm_fixed_gamma=1.071
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.864433811802, food_maa=0.635309815695, tray_accuracy=0.857813051146, strict_tray_accuracy=0.602777777778, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.039433811802, food_maa=-0.008690184305, tray_accuracy=0.015813051146, abs_sum=0.063937047253
+[2026-06-06T16:35:11]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p65_gamma_1p2
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.65
+svm_fixed_gamma=1.2
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.868421052632, food_maa=0.643002123388, tray_accuracy=0.860544532628, strict_tray_accuracy=0.611111111111, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.043421052632, food_maa=-0.000997876612, tray_accuracy=0.018544532628, abs_sum=0.062963461872
+[2026-06-06T16:36:02]
+out=runs\global_target_sweep\round5_predict_all_c_gamma_fine\c_0p65_gamma_1p4
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.65
+svm_fixed_gamma=1.4
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.870813397129, food_maa=0.646471203327, tray_accuracy=0.864942680776, strict_tray_accuracy=0.616666666667, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.045813397129, food_maa=0.002471203327, tray_accuracy=0.022942680776, abs_sum=0.071227281232
+[2026-06-06T16:37:29]
+out=runs\global_target_sweep\round6_nofood_frac_0\c_0p05_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.05
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+no_food_train_fraction=0.0
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.472089314195, food_maa=0.157382444363, tray_accuracy=0.431169532628, strict_tray_accuracy=0.066666666667, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.352910685805, food_maa=-0.486617555637, tray_accuracy=-0.410830467372, abs_sum=1.250358708815
+[2026-06-06T16:37:43]
+out=runs\global_target_sweep\round6_nofood_frac_0\c_0p1_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.1
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+no_food_train_fraction=0.0
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.607655502392, food_maa=0.266461838701, tray_accuracy=0.583433641975, strict_tray_accuracy=0.183333333333, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.217344497608, food_maa=-0.377538161299, tray_accuracy=-0.258566358025, abs_sum=0.853449016932
+[2026-06-06T16:37:57]
+out=runs\global_target_sweep\round6_nofood_frac_0\c_0p2_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.2
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+no_food_train_fraction=0.0
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.735247208931, food_maa=0.414622080195, tray_accuracy=0.720136684303, strict_tray_accuracy=0.347222222222, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.089752791069, food_maa=-0.229377919805, tray_accuracy=-0.121863315697, abs_sum=0.440994026570
+[2026-06-06T16:38:09]
+out=runs\global_target_sweep\round6_nofood_frac_0\c_0p3_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.3
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+no_food_train_fraction=0.0
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.777511961722, food_maa=0.470143901987, tray_accuracy=0.753203262787, strict_tray_accuracy=0.411111111111, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=-0.047488038278, food_maa=-0.173856098013, tray_accuracy=-0.088796737213, abs_sum=0.310140873504
+[2026-06-06T16:38:21]
+out=runs\global_target_sweep\round6_nofood_frac_0\c_0p4_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.4
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+no_food_train_fraction=0.0
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.828548644338, food_maa=0.567231817511, tray_accuracy=0.812164902998, strict_tray_accuracy=0.525000000000, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.003548644338, food_maa=-0.076768182489, tray_accuracy=-0.029835097002, abs_sum=0.110151923829
+[2026-06-06T16:38:33]
+out=runs\global_target_sweep\round6_nofood_frac_0\c_0p5_gamma_scale
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=global
+svm_no_cv=True
+svm_fixed_c=0.5
+svm_fixed_gamma=scale
+decision_labels=all
+patch_size=140
+no_food_per_instance=1
+no_food_train_fraction=0.0
+seed=7
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+metrics=food_sa=0.848484848485, food_maa=0.608759045325, tray_accuracy=0.839731040564, strict_tray_accuracy=0.572222222222, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.023484848485, food_maa=-0.035240954675, tray_accuracy=-0.002268959436, abs_sum=0.060994762596
+[2026-06-06T16:43:55]
+out=runs\global_target_sweep\round7_probability_c_scale\c_0p11_gamma_scale
+prepared_dir=data\gt_paper_baseline
+data_dir=None
+descriptor=cnn4096
+classifier=svm
+approach=global
+patch_size=140
+no_food_per_instance=1
+seed=7
+batch_size=64
+device=cuda
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+svm_no_cv=True
+svm_fixed_c=0.11
+svm_fixed_gamma=scale
+svm_c_grid=[0.1, 1.0, 10.0, 100.0]
+svm_gamma_grid=['scale', 'auto']
+best_params={"global": {"C": 0.11, "cv": "disabled", "gamma": "scale", "probability": true}, "patch": null}
+metrics=food_sa=0.859649122807, food_maa=0.626997830107, tray_accuracy=0.849291225750, strict_tray_accuracy=0.602777777778, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.034649122807, food_maa=-0.017002169893, tray_accuracy=0.007291225750, abs_sum=0.058942518450
+[2026-06-06T16:47:55]
+out=runs\global_target_sweep\round7_probability_c_scale\c_0p12_gamma_scale
+prepared_dir=data\gt_paper_baseline
+data_dir=None
+descriptor=cnn4096
+classifier=svm
+approach=global
+patch_size=140
+no_food_per_instance=1
+seed=7
+batch_size=64
+device=cuda
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+svm_no_cv=True
+svm_fixed_c=0.12
+svm_fixed_gamma=scale
+svm_c_grid=[0.1, 1.0, 10.0, 100.0]
+svm_gamma_grid=['scale', 'auto']
+best_params={"global": {"C": 0.12, "cv": "disabled", "gamma": "scale", "probability": true}, "patch": null}
+metrics=food_sa=0.860446570973, food_maa=0.627408011720, tray_accuracy=0.848854717813, strict_tray_accuracy=0.591666666667, test_instances=1254, test_trays=360
+target=food_sa=0.825000000000, food_maa=0.644000000000, tray_accuracy=0.842000000000
+delta_to_target=food_sa=0.035446570973, food_maa=-0.016591988280, tray_accuracy=0.006854717813, abs_sum=0.058893277066
+[2026-06-07T03:53:01]
+out=runs\patch_cnn4096_svm_fixed\patch_c1_gamma_scale_cache6144_patch_targets
+prepared_dir=data\gt_paper_baseline
+data_dir=None
+descriptor=cnn4096
+classifier=svm
+approach=patch
+patch_size=140
+no_food_per_instance=1
+seed=7
+batch_size=64
+device=cuda
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+svm_no_cv=True
+svm_fixed_c=1.0
+svm_fixed_gamma=scale
+svm_probability=False
+svm_cache_size_mb=6144.0
+svm_c_grid=[0.1, 1.0, 10.0, 100.0]
+svm_gamma_grid=['scale', 'auto']
+best_params={"global": null, "patch": {"C": 1.0, "cache_size_mb": 6144.0, "cv": "disabled", "gamma": "scale", "probability": false}}
+metrics=food_sa=0.847687400319, food_maa=0.641216600097, tray_accuracy=0.841744929453, strict_tray_accuracy=0.566666666667, test_instances=1254, test_trays=360
+target=food_sa=0.857000000000, food_maa=0.684000000000, tray_accuracy=0.838000000000
+delta_to_target=food_sa=-0.009312599681, food_maa=-0.042783399903, tray_accuracy=0.003744929453, abs_sum=0.055840929037
+
+[2026-06-07T14:05:46]
+out=runs\patch_cnn4096_svm_fixed\patch_c1_gamma_scale_cache6144_patch_targets
+note=re-scored existing patch run against corrected SVM/GT/P/CNN4096 paper target; no new training run
+prepared_dir=data\gt_paper_baseline
+descriptor=cnn4096
+classifier=svm
+approach=patch
+patch_size=140
+no_food_per_instance=1
+device=cuda
+feature_cache_dir=runs\baseline_cnn4096_svm_fixed\features
+svm_no_cv=True
+svm_fixed_c=1.0
+svm_fixed_gamma=scale
+svm_probability=False
+svm_cache_size_mb=6144.0
+best_params={"global": null, "patch": {"C": 1.0, "cache_size_mb": 6144.0, "cv": "disabled", "gamma": "scale", "probability": false}}
+metrics=food_sa=0.847687400319, food_maa=0.641216600097, tray_accuracy=0.841744929453, strict_tray_accuracy=0.566666666667, test_instances=1254, test_trays=360
+target=food_sa=0.857000000000, food_maa=0.575000000000, tray_accuracy=0.838000000000
+delta_to_target=food_sa=-0.009312599681, food_maa=0.066216600097, tray_accuracy=0.003744929453, abs_sum=0.079273129231
+[2026-06-08T00:21:02]
+out=runs\ablation_efficientnet_b0_svm_global_c0p12_gamma_scale
+prepared_dir=data\gt_paper_baseline
+data_dir=None
+descriptor=efficientnet_b0
+classifier=svm
+approach=global
+patch_size=140
+no_food_per_instance=1
+seed=7
+batch_size=64
+device=cuda
+feature_cache_dir=runs\ablation_feature_cache
+svm_no_cv=True
+svm_fixed_c=0.12
+svm_fixed_gamma=scale
+svm_probability=True
+svm_cache_size_mb=6144.0
+svm_c_grid=[0.1, 1.0, 10.0, 100.0]
+svm_gamma_grid=['scale', 'auto']
+best_params={"global": {"C": 0.12, "cache_size_mb": 6144.0, "cv": "disabled", "gamma": "scale", "probability": true}, "patch": null}
+metrics=food_sa=0.893141945774, food_maa=0.691663912469, tray_accuracy=0.880949074074, strict_tray_accuracy=0.672222222222, test_instances=1254, test_trays=360
+[2026-06-08T00:42:00]
+out=runs\ablation_resnet50_svm_global_c0p12_gamma_scale
+prepared_dir=data\gt_paper_baseline
+data_dir=None
+descriptor=resnet50
+classifier=svm
+approach=global
+patch_size=140
+no_food_per_instance=1
+seed=7
+batch_size=64
+device=cuda
+feature_cache_dir=runs\ablation_feature_cache
+svm_no_cv=True
+svm_fixed_c=0.12
+svm_fixed_gamma=scale
+svm_probability=True
+svm_cache_size_mb=6144.0
+svm_c_grid=[0.1, 1.0, 10.0, 100.0]
+svm_gamma_grid=['scale', 'auto']
+best_params={"global": {"C": 0.12, "cache_size_mb": 6144.0, "cv": "disabled", "gamma": "scale", "probability": true}, "patch": null}
+metrics=food_sa=0.878787878788, food_maa=0.631909885774, tray_accuracy=0.873137125220, strict_tray_accuracy=0.652777777778, test_instances=1254, test_trays=360
+[2026-06-08T00:58:54]
+out=runs\ablation_mobilenet_v3_large_svm_global_c0p12_gamma_scale
+prepared_dir=data\gt_paper_baseline
+data_dir=None
+descriptor=mobilenet_v3_large
+classifier=svm
+approach=global
+patch_size=140
+no_food_per_instance=1
+seed=7
+batch_size=64
+device=cuda
+feature_cache_dir=runs\ablation_feature_cache
+svm_no_cv=True
+svm_fixed_c=0.12
+svm_fixed_gamma=scale
+svm_probability=True
+svm_cache_size_mb=6144.0
+svm_c_grid=[0.1, 1.0, 10.0, 100.0]
+svm_gamma_grid=['scale', 'auto']
+best_params={"global": {"C": 0.12, "cache_size_mb": 6144.0, "cv": "disabled", "gamma": "scale", "probability": true}, "patch": null}
+metrics=food_sa=0.901913875598, food_maa=0.701704807674, tray_accuracy=0.891779100529, strict_tray_accuracy=0.697222222222, test_instances=1254, test_trays=360

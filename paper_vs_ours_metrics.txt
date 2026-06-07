@@ -1,0 +1,56 @@
+paper vs our results
+====================
+
+all rows are gt + cnn4096 + svm.
+delta means ours - paper.
+abs sum means abs(Food SA delta) + abs(Food MAA delta) + abs(Tray Accuracy delta).
+
+
+1) global
+---------
+paper target:
+Food SA = 0.825
+Food MAA = 0.644
+Tray Accuracy = 0.842
+
+our result:
+Food SA = 0.860446570973
+Food MAA = 0.627408011720
+Tray Accuracy = 0.848854717813
+
+deltas:
+Food SA delta = +0.035446570973
+Food MAA delta = -0.016591988280
+Tray Accuracy delta = +0.006854717813
+abs sum = 0.058893277066
+
+
+2) patch based
+--------------
+paper target:
+Food SA = 0.857
+Food MAA = 0.575
+Tray Accuracy = 0.838
+
+our result:
+Food SA = 0.847687400319
+Food MAA = 0.641216600097
+Tray Accuracy = 0.841744929453
+
+deltas:
+Food SA delta = -0.009312599681
+Food MAA delta = +0.066216600097
+Tray Accuracy delta = +0.003744929453
+abs sum = 0.079273129231
+
+
+quick interpretation
+--------------------
+global:
+our Food SA and Tray Accuracy are slightly higher than the paper target, while
+Food MAA is slightly lower.
+
+patch based:
+our Food SA is slightly lower than the paper target, while Food MAA and Tray
+Accuracy are slightly higher. the total absolute delta is below 0.1, so this
+run satisfies the requested patch stopping rule.

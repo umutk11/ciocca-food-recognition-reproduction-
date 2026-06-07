@@ -1,0 +1,83 @@
+global feature ablation results
+===============================
+
+scope
+-----
+all rows use the same setup except the feature extractor:
+
+dataset = gt_paper_baseline
+approach = global
+classifier = svm
+svm C = 0.12
+svm gamma = scale
+svm cv = disabled
+device = cuda
+patch size = 140
+no-food per instance = 1
+
+cnn4096 is the paper reproduction feature extractor.
+resnet50, efficientnet_b0, and mobilenet_v3_large are modern ImageNet-pretrained
+feature extractor ablations.
+
+
+results
+-------
+
+| feature extractor | Food SA | Food MAA | Tray Accuracy | Strict Tray Accuracy |
+|---|---:|---:|---:|---:|
+| cnn4096 | 0.860446570973 | 0.627408011720 | 0.848854717813 | 0.591666666667 |
+| resnet50 | 0.878787878788 | 0.631909885774 | 0.873137125220 | 0.652777777778 |
+| efficientnet_b0 | 0.893141945774 | 0.691663912469 | 0.880949074074 | 0.672222222222 |
+| mobilenet_v3_large | 0.901913875598 | 0.701704807674 | 0.891779100529 | 0.697222222222 |
+
+
+ranking by Food SA
+------------------
+1. mobilenet_v3_large = 0.901913875598
+2. efficientnet_b0 = 0.893141945774
+3. resnet50 = 0.878787878788
+4. cnn4096 = 0.860446570973
+
+
+ranking by Food MAA
+-------------------
+1. mobilenet_v3_large = 0.701704807674
+2. efficientnet_b0 = 0.691663912469
+3. resnet50 = 0.631909885774
+4. cnn4096 = 0.627408011720
+
+
+ranking by Tray Accuracy
+------------------------
+1. mobilenet_v3_large = 0.891779100529
+2. efficientnet_b0 = 0.880949074074
+3. resnet50 = 0.873137125220
+4. cnn4096 = 0.848854717813
+
+
+quick interpretation
+--------------------
+all modern ImageNet-pretrained feature extractors outperform the paper cnn4096
+global baseline under the same fixed SVM setting.
+
+mobilenet_v3_large is the best global feature extractor in this ablation. it
+achieves the highest Food SA, Food MAA, Tray Accuracy, and Strict Tray Accuracy.
+
+efficientnet_b0 is the second strongest result and is also clearly above
+cnn4096. resnet50 improves Food SA, Tray Accuracy, and Strict Tray Accuracy over
+cnn4096, but its Food MAA improvement is small.
+
+
+run folders
+-----------
+cnn4096:
+runs\global_target_sweep\round7_probability_c_scale\c_0p12_gamma_scale
+
+resnet50:
+runs\ablation_resnet50_svm_global_c0p12_gamma_scale
+
+efficientnet_b0:
+runs\ablation_efficientnet_b0_svm_global_c0p12_gamma_scale
+
+mobilenet_v3_large:
+runs\ablation_mobilenet_v3_large_svm_global_c0p12_gamma_scale

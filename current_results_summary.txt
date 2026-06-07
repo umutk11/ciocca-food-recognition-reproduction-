@@ -1,0 +1,72 @@
+current experiment results
+==========================
+
+scope
+-----
+dataset path:
+C:\Users\Umut Nevzat Kahraman\Desktop\archive - sifirdan
+
+prepared gt dataset:
+data\gt_paper_baseline
+
+all results below are gt-only. no segmentation pipeline was used.
+
+
+1) gt + cnn4096 + svm + global
+--------------------------------
+run folder:
+runs\global_target_sweep\round7_probability_c_scale\c_0p12_gamma_scale
+
+settings:
+descriptor = cnn4096
+classifier = svm
+approach = global
+svm C = 0.12
+svm gamma = scale
+svm cv = disabled
+svm probability = true
+device = cuda
+feature cache = runs\baseline_cnn4096_svm_fixed\features
+
+metrics:
+Food SA = 0.860446570973
+Food MAA = 0.627408011720
+Tray Accuracy = 0.848854717813
+Strict Tray Accuracy = 0.591666666667
+Test instances = 1254
+Test trays = 360
+
+
+2) gt + cnn4096 + svm + patch based
+------------------------------------
+run folder:
+runs\patch_cnn4096_svm_fixed\patch_c1_gamma_scale_cache6144_patch_targets
+
+settings:
+descriptor = cnn4096
+classifier = svm
+approach = patch
+svm C = 1.0
+svm gamma = scale
+svm cv = disabled
+svm probability = false
+svm cache size mb = 6144
+device = cuda
+feature cache = runs\baseline_cnn4096_svm_fixed\features
+
+metrics:
+Food SA = 0.847687400319
+Food MAA = 0.641216600097
+Tray Accuracy = 0.841744929453
+Strict Tray Accuracy = 0.566666666667
+Test instances = 1254
+Test trays = 360
+
+
+notes
+-----
+tested_metrics.txt contains the chronological run log with settings, metrics,
+targets, and deltas.
+
+The patch based run used the cached cnn4096 patch features. the long runtime was
+caused by rbf svm training on the full patch feature set.

@@ -1,0 +1,23 @@
+{
+  "patch_size": 140,
+  "knn_k": 3,
+  "svm_kernel": "rbf",
+  "approaches": ["global", "patch", "sum", "product"],
+  "classifiers": ["knn", "svm"],
+  "descriptors": [
+    "lbp",
+    "cedd",
+    "hist",
+    "gabor",
+    "og",
+    "lcc",
+    "cm",
+    "cwt",
+    "cnn128",
+    "cnn4096",
+    "bocfr"
+  ],
+  "svm_c_grid": [0.1, 1.0, 10.0, 100.0],
+  "svm_gamma_grid": ["scale", "auto"]
+}
+
